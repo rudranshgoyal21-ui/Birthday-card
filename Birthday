@@ -1,0 +1,76 @@
+export default function BirthdayCard() { return ( <div className="min-h-screen bg-gradient-to-br from-black via-zinc-900 to-orange-950 flex items-center justify-center p-6 overflow-hidden"> <div className="relative max-w-3xl w-full rounded-[32px] bg-white/10 backdrop-blur-xl border border-white/20 shadow-2xl p-8 md:p-12 text-white overflow-hidden"> <div className="absolute -top-20 -right-20 w-64 h-64 bg-orange-500/30 rounded-full blur-3xl animate-pulse"></div> <div className="absolute -bottom-24 -left-24 w-72 h-72 bg-red-500/20 rounded-full blur-3xl animate-pulse"></div>
+
+<div className="relative z-10 text-center space-y-8">
+      <div>
+        <h1 className="text-5xl md:text-7xl font-black tracking-tight uppercase">
+          Happy Birthday
+        </h1>
+        <p className="mt-4 text-orange-300 text-lg md:text-2xl font-semibold">
+          To The Strongest Calisthenics Beast 💪
+        </p>
+      </div>
+
+      <div className="grid md:grid-cols-3 gap-4">
+        {[
+          {
+            emoji: '🔥',
+            title: 'Discipline',
+            text: 'Every rep, every set, every day — you inspire everyone around you.'
+          },
+          {
+            emoji: '🏆',
+            title: 'Strength',
+            text: 'At 16, you are already building a champion mindset.'
+          },
+          {
+            emoji: '⚡',
+            title: 'Energy',
+            text: 'Keep chasing goals, mastering skills, and leveling up.'
+          }
+        ].map((item, index) => (
+          <div
+            key={index}
+            className="group rounded-3xl border border-white/10 bg-white/5 p-5 hover:scale-105 transition-all duration-300 hover:bg-orange-500/20"
+          >
+            <div className="text-5xl mb-3 group-hover:animate-bounce">{item.emoji}</div>
+            <h2 className="text-2xl font-bold mb-2">{item.title}</h2>
+            <p className="text-sm text-zinc-200 leading-relaxed">{item.text}</p>
+          </div>
+        ))}
+      </div>
+
+      <div className="bg-black/30 rounded-3xl p-6 border border-orange-400/20 shadow-lg">
+        <p className="text-xl md:text-2xl leading-relaxed font-medium text-zinc-100">
+          “May this year bring you more muscle-ups, more PRs, more confidence,
+          and endless happiness. Never stop being unstoppable.”
+        </p>
+      </div>
+
+      <div className="flex flex-wrap justify-center gap-4 pt-2">
+        {['Pull Ups', 'Muscle Ups', 'Front Lever', 'Handstand', 'Planche'].map((skill) => (
+          <span
+            key={skill}
+            className="px-5 py-3 rounded-full bg-orange-500/20 border border-orange-400/40 text-orange-200 font-semibold hover:scale-110 transition-transform"
+          >
+            {skill}
+          </span>
+        ))}
+      </div>
+
+      <div className="pt-4">
+        <button
+          className="px-8 py-4 rounded-full bg-gradient-to-r from-orange-500 to-red-500 text-white text-lg font-bold shadow-xl hover:scale-110 transition-transform duration-300"
+          onClick={() => alert('🎉 Keep grinding and have an amazing birthday, legend! 💪🔥')}
+        >
+          Tap For Birthday Energy ⚡
+        </button>
+      </div>
+
+      <p className="text-zinc-400 text-sm pt-4">
+        Made with respect for a future calisthenics legend 🖤
+      </p>
+    </div>
+  </div>
+</div>
+
+); }
